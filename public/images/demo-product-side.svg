@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <rect width="640" height="480" fill="#e9eee9"/>
+  <path d="M138 302 233 171h190l79 70-67 102H182z" fill="#ef6a24" stroke="#202321" stroke-width="12" stroke-linejoin="round"/>
+  <path d="m233 171 51 84h218M284 255l-102 88" fill="none" stroke="#202321" stroke-width="9"/>
+  <path d="M321 172v-40h83v40" fill="none" stroke="#202321" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="229" cy="315" r="18" fill="#202321"/><circle cx="405" cy="315" r="18" fill="#202321"/>
+  <text x="320" y="426" text-anchor="middle" fill="#555850" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3">VISTA LATERAL · DEMO</text>
+</svg>

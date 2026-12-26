@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <rect width="640" height="480" fill="#ece9e1"/>
+  <circle cx="320" cy="240" r="168" fill="none" stroke="#d4d0c6" stroke-width="2"/>
+  <path d="M225 168h190l27 37v141H198V205z" fill="#ef6a24" stroke="#202321" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M265 165v-37h110v37" fill="none" stroke="#202321" stroke-width="12" stroke-linecap="round"/>
+  <path d="M198 226h244M270 267h100" fill="none" stroke="#202321" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="250" cy="323" r="9" fill="#202321"/><circle cx="390" cy="323" r="9" fill="#202321"/>
+  <text x="320" y="426" text-anchor="middle" fill="#555850" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3">IMAGEN DE MUESTRA</text>
+</svg>
